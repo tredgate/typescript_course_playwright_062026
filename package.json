@@ -1,0 +1,22 @@
+{
+  "name": "typescript_course_playwright_062026",
+  "version": "1.0.0",
+  "description": "Hurá Playwright!",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tredgate/typescript_course_playwright_062026.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/tredgate/typescript_course_playwright_062026/issues"
+  },
+  "homepage": "https://github.com/tredgate/typescript_course_playwright_062026#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.61.0",
+    "@types/node": "^25.9.3"
+  }
+}
